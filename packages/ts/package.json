@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@eslint/js": "~10.0.1",
-    "@stylistic/eslint-plugin": "~6.0.0-beta.5",
+    "@stylistic/eslint-plugin": "~6.0.1",
     "@typescript-eslint/parser": "~8.72.0",
     "eslint-config-prettier": "~10.1.5",
     "eslint-import-resolver-typescript": "~4.4.4",
