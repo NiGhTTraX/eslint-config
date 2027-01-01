@@ -9,17 +9,12 @@ import { defineConfig } from "eslint/config";
 export const EXTENSIONS = "{js,mjs,cjs,ts,cts,mts,jsx,tsx}";
 
 /**
- * @param {import('typescript-eslint').InfiniteDepthConfigWithExtends[]} [configs]
- *
  * @param {object} opts
  * @param {string[]} [opts.ignores] A list of globs that will be ignored.
  * @param {string[]} [opts.devDeps] A list of globs that will be matched for
  *   the `import-x/no-extraneous-dependencies` rule's `devDependencies` option.
  */
-export const nighttraxTS = (
-  configs = [],
-  { devDeps = [], ignores = [] } = {},
-) =>
+export const nighttraxTS = ({ devDeps = [], ignores = [] } = {}) =>
   defineConfig([
     {
       linterOptions: {
@@ -121,6 +116,4 @@ export const nighttraxTS = (
         "@typescript-eslint/no-require-imports": "off",
       },
     },
-
-    ...configs,
   ]);

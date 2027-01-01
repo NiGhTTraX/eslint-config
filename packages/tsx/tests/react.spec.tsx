@@ -1,5 +1,9 @@
 import { forwardRef, Fragment, useEffect, useMemo, useState } from "react";
 
+// Check that TypeScript rules also work.
+// eslint-disable-next-line @typescript-eslint/no-explicit-any,@typescript-eslint/no-unused-vars
+let x: any;
+
 // eslint-disable-next-line @eslint-react/kit/function-component-definition
 function NamedComponent() {
   return <span>Hello</span>;
