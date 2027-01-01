@@ -37,12 +37,6 @@ export const nighttraxTS = (
       },
     },
 
-    {
-      plugins: {
-        "@stylistic": stylistic,
-      },
-    },
-
     pluginJs.configs.recommended,
 
     tsEslint.configs.recommendedTypeChecked,
@@ -54,6 +48,10 @@ export const nighttraxTS = (
     pluginImportX.flatConfigs.typescript,
 
     {
+      plugins: {
+        "@stylistic": stylistic,
+      },
+      name: "Stylistic",
       rules: {
         "arrow-body-style": ["error", "as-needed"],
         "object-shorthand": "error",
@@ -73,6 +71,7 @@ export const nighttraxTS = (
     },
 
     {
+      name: "Imports",
       rules: {
         "import-x/no-extraneous-dependencies": [
           "error",
@@ -97,6 +96,7 @@ export const nighttraxTS = (
     },
 
     {
+      name: "Typescript",
       rules: {
         // This is already turned off for TS files,
         // but leaving it on for JS requires globals, e.g., module.exports,
@@ -115,6 +115,7 @@ export const nighttraxTS = (
     },
 
     {
+      name: "CommonJS",
       files: ["**/*.cjs"],
       rules: {
         "@typescript-eslint/no-require-imports": "off",
