@@ -3,6 +3,34 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [14.0.0](https://github.com/NiGhTTraX/eslint-config/compare/%40nighttrax%2Feslint-config-ts%4013.3.0...%40nighttrax%2Feslint-config-ts%4014.0.0) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** update dependency @stylistic/eslint-plugin to ~6.1.0 ([b8d1f48](https://github.com/NiGhTTraX/eslint-config/commit/b8d1f4850c2a6663b6307c4cd7df8e4bb074196d))
+- **deps:** update dependency eslint-config-prettier to ~10.2.0 ([d88e2d9](https://github.com/NiGhTTraX/eslint-config/commit/d88e2d96cff9c74174dc2cf9be0cb25d3b977245))
+- **deps:** update dependency eslint-plugin-import-x to ~4.18.0 ([4ad9d3b](https://github.com/NiGhTTraX/eslint-config/commit/4ad9d3b91997e27b287c2c972d52855fa17ea5d4))
+- **deps:** update dependency eslint-plugin-import-x to ~4.19.0 ([c37a0fa](https://github.com/NiGhTTraX/eslint-config/commit/c37a0fa2bdd9ad9e2582a5ef1a7d9c6978136812))
+- **deps:** update dependency eslint-plugin-import-x to ~4.20.0 ([9bb1507](https://github.com/NiGhTTraX/eslint-config/commit/9bb1507fd02a35a974a8b0845baa85a77a9b4c50))
+- **deps:** update typescript-eslint monorepo to ~8.71.0 ([33b077d](https://github.com/NiGhTTraX/eslint-config/commit/33b077dbf164e90d85d1294b90fe2f6d89dba674))
+- **deps:** update typescript-eslint monorepo to ~8.72.0 ([55776c4](https://github.com/NiGhTTraX/eslint-config/commit/55776c4754707a3e7cb4880a076c64555b8073bf))
+- **deps:** update typescript-eslint monorepo to ~8.73.0 ([dae890c](https://github.com/NiGhTTraX/eslint-config/commit/dae890c06b26a253fbb598195f03b5d95cbfb67c))
+- **deps:** update typescript-eslint monorepo to ~8.74.0 ([d3cb0c1](https://github.com/NiGhTTraX/eslint-config/commit/d3cb0c1545a33c7ad8bac315c4dfe485c003c6ae))
+- **deps:** update typescript-eslint monorepo to ~8.75.0 ([3202632](https://github.com/NiGhTTraX/eslint-config/commit/3202632c6c879b8eb81a4a1c5f3f38d869f94abf))
+- **deps:** update typescript-eslint monorepo to ~8.76.0 ([698dca7](https://github.com/NiGhTTraX/eslint-config/commit/698dca708299eaf2db0556243c2e2616de539d0c))
+
+### Code Refactoring
+
+- **ts,tsx:** Remove configs param ([84d890a](https://github.com/NiGhTTraX/eslint-config/commit/84d890ae326a3c8ec329be191f8480caa9807c42))
+
+### Features
+
+- **ts:** Allow `require` for CJS ([1152790](https://github.com/NiGhTTraX/eslint-config/commit/11527900863893400e1dbf0aaac46ac2a06e17d0))
+
+### BREAKING CHANGES
+
+- **ts,tsx:** Remove configs param
+
 ## [13.1.1](https://github.com/NiGhTTraX/eslint-config/compare/@nighttrax/eslint-config-ts@13.1.0...@nighttrax/eslint-config-ts@13.1.1) (2026-06-07)
 
 ### Bug Fixes

@@ -3,6 +3,44 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [14.0.0](https://github.com/NiGhTTraX/eslint-config/compare/%40nighttrax%2Feslint-config-tsx%4013.3.0...%40nighttrax%2Feslint-config-tsx%4014.0.0) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** update dependency @eslint-react/eslint-plugin to ~5.21.0 ([282ebcd](https://github.com/NiGhTTraX/eslint-config/commit/282ebcdf9d02313d9022d222023dd295b81f16ed))
+- **deps:** update dependency @eslint-react/eslint-plugin to ~5.22.0 ([558b353](https://github.com/NiGhTTraX/eslint-config/commit/558b35321a58100ce85bea339573273956335067))
+- **deps:** update dependency @eslint-react/eslint-plugin to ~5.23.0 ([3ca8671](https://github.com/NiGhTTraX/eslint-config/commit/3ca867119041882a31e6c75da8c75d920c543cf8))
+- **deps:** update dependency @eslint-react/eslint-plugin to ~5.24.0 ([57cb54b](https://github.com/NiGhTTraX/eslint-config/commit/57cb54b5f9835630c31c1d1b38323540cb61d915))
+- **deps:** update dependency @eslint-react/eslint-plugin to ~5.26.0 ([d1e0d62](https://github.com/NiGhTTraX/eslint-config/commit/d1e0d62ef6094234a27938a04f071fba92264d15))
+- **deps:** update dependency @eslint-react/eslint-plugin to ~5.27.0 ([1294af3](https://github.com/NiGhTTraX/eslint-config/commit/1294af399340b7099f4bc27e4a367fc8419af6ca))
+- **deps:** update dependency @eslint-react/eslint-plugin to ~5.28.0 ([ab4e050](https://github.com/NiGhTTraX/eslint-config/commit/ab4e0504f5ca7da935ef63760bcf68fc7fa1a946))
+- **deps:** update dependency @eslint-react/eslint-plugin to ~5.30.0 ([b249685](https://github.com/NiGhTTraX/eslint-config/commit/b249685e49b9782ba95c7ba2f38a715844a9db09))
+- **deps:** update dependency @eslint-react/kit to ~5.21.0 ([e7adbca](https://github.com/NiGhTTraX/eslint-config/commit/e7adbcab6a209aed8aff7ae220a4aeea3100596f))
+- **deps:** update dependency @eslint-react/kit to ~5.23.0 ([be46557](https://github.com/NiGhTTraX/eslint-config/commit/be46557c686364ce0ac017770ad8c43c44007239))
+- **deps:** update dependency @eslint-react/kit to ~5.24.0 ([d5a3f41](https://github.com/NiGhTTraX/eslint-config/commit/d5a3f413d474dc5a1180f0d4736592d8cc06e940))
+- **deps:** update dependency @eslint-react/kit to ~5.26.0 ([2b1454d](https://github.com/NiGhTTraX/eslint-config/commit/2b1454d95b53702ef82b12057dc1c9abb113f85a))
+- **deps:** update dependency @eslint-react/kit to ~5.27.0 ([0fa39ae](https://github.com/NiGhTTraX/eslint-config/commit/0fa39ae7746c9808dc92f283606c5990d4456b15))
+- **deps:** update dependency @eslint-react/kit to ~5.28.0 ([42e1c35](https://github.com/NiGhTTraX/eslint-config/commit/42e1c35b656ac7bdecdfe7d2bfa903211258c04e))
+- **deps:** update dependency @eslint-react/kit to ~5.30.0 ([eb6bd32](https://github.com/NiGhTTraX/eslint-config/commit/eb6bd322b9f1bbbdc8701a16838ac09277aba787))
+- **deps:** update dependency eslint-plugin-react-you-might-not-need-an-effect to ~1.1.0 ([bc292f8](https://github.com/NiGhTTraX/eslint-config/commit/bc292f89a6dcdc111c7d93ab9a8260eb09b6771e))
+- **deps:** update dependency eslint-plugin-react-you-might-not-need-an-effect to ~1.2.0 ([5950d31](https://github.com/NiGhTTraX/eslint-config/commit/5950d31d80e0aa8579e37b321d564d728f25c962))
+- **deps:** update dependency eslint-plugin-react-you-might-not-need-an-effect to ~1.3.0 ([1f88bb7](https://github.com/NiGhTTraX/eslint-config/commit/1f88bb795ce2662eb3c43bd0fef3bb4275c28bc6))
+- **deps:** update dependency eslint-plugin-react-you-might-not-need-an-effect to ~1.4.0 ([eb1c05a](https://github.com/NiGhTTraX/eslint-config/commit/eb1c05a30bb625861a274318f2a91ac64b4cb009))
+- **deps:** update typescript-eslint monorepo to ~8.71.0 ([33b077d](https://github.com/NiGhTTraX/eslint-config/commit/33b077dbf164e90d85d1294b90fe2f6d89dba674))
+- **deps:** update typescript-eslint monorepo to ~8.72.0 ([55776c4](https://github.com/NiGhTTraX/eslint-config/commit/55776c4754707a3e7cb4880a076c64555b8073bf))
+- **deps:** update typescript-eslint monorepo to ~8.73.0 ([dae890c](https://github.com/NiGhTTraX/eslint-config/commit/dae890c06b26a253fbb598195f03b5d95cbfb67c))
+- **deps:** update typescript-eslint monorepo to ~8.74.0 ([d3cb0c1](https://github.com/NiGhTTraX/eslint-config/commit/d3cb0c1545a33c7ad8bac315c4dfe485c003c6ae))
+- **deps:** update typescript-eslint monorepo to ~8.75.0 ([3202632](https://github.com/NiGhTTraX/eslint-config/commit/3202632c6c879b8eb81a4a1c5f3f38d869f94abf))
+- **deps:** update typescript-eslint monorepo to ~8.76.0 ([698dca7](https://github.com/NiGhTTraX/eslint-config/commit/698dca708299eaf2db0556243c2e2616de539d0c))
+
+### Code Refactoring
+
+- **ts,tsx:** Remove configs param ([84d890a](https://github.com/NiGhTTraX/eslint-config/commit/84d890ae326a3c8ec329be191f8480caa9807c42))
+
+### BREAKING CHANGES
+
+- **ts,tsx:** Remove configs param
+
 ## [13.1.2](https://github.com/NiGhTTraX/eslint-config/compare/@nighttrax/eslint-config-tsx@13.1.1...@nighttrax/eslint-config-tsx@13.1.2) (2026-06-07)
 
 ### Bug Fixes
