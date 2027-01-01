@@ -9,7 +9,7 @@
     "bump:major": "lerna version major",
     "bump:minor": "lerna version minor",
     "bump:prerelease": "lerna version premajor",
-    "lint": "TIMING=1 eslint ."
+    "lint": "eslint ."
   },
   "devDependencies": {
     "@eslint/config-inspector": "~3.5.0",
