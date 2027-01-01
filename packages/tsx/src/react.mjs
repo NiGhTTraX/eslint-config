@@ -23,19 +23,28 @@ export const nighttraxReact = (
       eslintReactKit().use(functionComponentDefinition).getConfig(),
 
       {
-        plugins: {
-          "@no-effect": reactYouMightNotNeedAnEffect,
-        },
         settings: {
           "react-x": {
             version,
           },
         },
+      },
+
+      {
+        name: "Stylistic",
         rules: {
           "@stylistic/jsx-curly-brace-presence": "error",
           "@stylistic/jsx-shorthand-boolean": "error",
           "@stylistic/jsx-shorthand-fragment": "error",
+        },
+      },
 
+      {
+        plugins: {
+          "@no-effect": reactYouMightNotNeedAnEffect,
+        },
+        name: "Hooks",
+        rules: {
           "@no-effect/no-pass-live-state-to-parent": "error",
           "@no-effect/no-event-handler": "error",
         },
