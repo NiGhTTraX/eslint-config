@@ -114,5 +114,12 @@ export const nighttraxTS = (
       },
     },
 
+    {
+      files: ["**/*.cjs"],
+      rules: {
+        "@typescript-eslint/no-require-imports": "off",
+      },
+    },
+
     ...configs,
   ]);
